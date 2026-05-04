@@ -1,0 +1,9 @@
+time,input,category,priority,confidence,department,reason2026-05-04 00:20:16.067591,i got broken product,Delivery,High,80,Logistics Team,Customer reported receiving a damaged or defective product
+2026-05-04 00:21:16.693463,where is my refund,Billing,High,90,Finance Team,Refund inquiry with urgency implied by the phrase 'where is'
+2026-05-04 00:35:19,i got good product,General,Low,50,Customer Support
+2026-05-04 00:35:56,where is my order,Delivery,Medium,80,Logistics Team
+2026-05-04 00:47:11,my order is delayed,Delivery,Medium,80,Logistics Team
+2026-05-04 00:48:48,the app is getting crashed again and again please notify technical support team,Technical,High,95,Tech Support
+2026-05-04 00:49:58,your delivery partners are not providing good service multiple time ,Delivery,Medium,85,Logistics Team
+2026-05-04 01:01:15,need refund immidiately,Billing,High,90,Finance Team,Request for immediate refund implies urgency and potential financial loss.
+2026-05-04 01:04:36,please solve my query,General,Low,80,Customer Support,Lack of specific information or request for assistance without clear context

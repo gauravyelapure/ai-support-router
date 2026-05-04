@@ -1,0 +1,10 @@
+
+2026-05-04 00:01:09.888945 | i did not recieved refund | Billing | High | Finance Team | Refund issue reported by customer
+2026-05-04 00:05:56.657295 | i didnt recieved my refund | Delivery | High | Logistics Team | Refund issue reported by customer
+2026-05-04 00:06:30.590607 | the app is crashed | Technical | High | Tech Support | App not functioning as expected
+2026-05-04 00:07:04.400773 | order not recieved | Delivery | High | Logistics Team | Customer is reporting that their order has not arrived, requiring immediate attention and resolution.
+2026-05-04 00:07:36.734061 | refund not received | Billing | Medium | Finance Team | Customer is reporting an issue with a refund
+2026-05-04 00:08:03.341986 | got broken product | Delivery | High | Logistics Team | Product arrived in damaged condition
+2026-05-04 00:08:26.014664 | my name is gaurav | General | Low | Customer Support | This message appears to be a greeting and does not relate to any specific issue or concern.
+2026-05-04 00:09:15.612717 | i did not recieved my refund | Billing | High | Finance Team | Refund not received by customer
+2026-05-04 00:10:05.332704 | payment failed but amount deducted | Billing | High | Finance Team | Payment processing issue, customer's funds are stuck in limbo
